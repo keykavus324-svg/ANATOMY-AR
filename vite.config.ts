@@ -24,5 +24,8 @@ export default defineConfig(async ({ mode }) => {
     plugins,
     envPrefix: ['VITE_', 'NEXT_PUBLIC_'],
     define: processEnvDefines,
+    // Preview hosts (e.g. the sandbox proxy) are not localhost, so allow them explicitly.
+    server: { host: true, allowedHosts: ['.e2b.app', '.arcada.app', 'localhost', '127.0.0.1'] },
+    preview: { host: true, allowedHosts: ['.e2b.app', '.arcada.app', 'localhost', '127.0.0.1'] },
   };
 })
