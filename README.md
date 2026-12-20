@@ -4,15 +4,10 @@ Türkçe, tarayıcıda çalışan 3D anatomi atlası. İnsan vücudunu sistemler
 inceleyebilir, kesitler üzerinde çalışabilir, cerrahi akışları deneyebilir ve
 kamerayı kullanarak kendi vücudunuzun üzerinde anatomiyi keşfedebilirsiniz.
 
-[![Canlı Site](https://img.shields.io/badge/Canlı%20Site-anatomi--ar--ruwp.arcada.app-2ea44f?style=for-the-badge)](https://anatomi-ar-ruwp.arcada.app)
-[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-keykavus324--svg.github.io%2FANATOMY--AR-1f6feb?style=for-the-badge)](https://keykavus324-svg.github.io/ANATOMY-AR/)
-
-## Canlı sürümler
-
-| Sürüm | Adres |
-| --- | --- |
-| **Ana canlı site** | <https://anatomi-ar-ruwp.arcada.app> |
-| **GitHub Pages** | <https://keykavus324-svg.github.io/ANATOMY-AR/> |
+> ### 🔴 Canlı site: <https://anatomi-ar-ruwp.arcada.app>
+> Bu depo yalnızca kaynak kodu barındırır; **GitHub Pages üzerinde yayın yapılmaz**.
+> Uygulama verisini `/api/*` sunucusuz uç noktalarından (Supabase) alır, statik hosting
+> bu veri katmanını çalıştıramaz. Yayın Arcada üzerinde yapılır.
 
 ## Özellikler
 
@@ -55,7 +50,7 @@ kamerayı kullanarak kendi vücudunuzun üzerinde anatomiyi keşfedebilirsiniz.
 │   ├── academy/         # Akademi görselleri
 │   ├── atlas/           # Kesit verisi (section-detail.bin)
 │   ├── images/          # Ana görseller (atlas, organ önizlemeleri)
-│   ├── parts/           # Anatomik yapı görselleri (448 dosya)
+│   ├── parts/           # Anatomik yapı görselleri (447 dosya)
 │   ├── pose/            # Poz tahmini modeli ve WASM çalışma zamanı
 │   ├── theatre/         # Ameliyathane / organ katman görselleri
 │   └── voice/           # espeak-ng çalışma zamanı ve lisans dosyaları
@@ -64,8 +59,6 @@ kamerayı kullanarak kendi vücudunuzun üzerinde anatomiyi keşfedebilirsiniz.
 │   ├── lib/             # Atlas, kesit, doku, ders, kamera, seçim ve yardımcı mantık
 │   ├── App.tsx          # Uygulama kabuğu ve mod yönlendirmesi
 │   └── main.tsx
-├── scripts/
-│   └── prepare-pages.mjs # GitHub Pages derleme sonrası yol düzeltmesi
 ├── index.html
 └── vite.config.ts
 ```
@@ -100,25 +93,25 @@ FULLSTACK_RESTORE_API_URL=
 
 ## Yayınlama
 
-### GitHub Pages (bu depo üzerinden otomatik)
+### Arcada (ana canlı site)
 
-`.github/workflows/pages.yml` her `main` push'unda (ve elle tetiklendiğinde) siteyi derler ve
-GitHub Pages'e yayınlar:
+Yayın **Arcada** üzerinde yapılır: <https://anatomi-ar-ruwp.arcada.app>
 
-1. `npm ci`
-2. `npm run build -- --base=/ANATOMY-AR/`
-3. `node scripts/prepare-pages.mjs /ANATOMY-AR/` — çalışma zamanındaki kök tabanlı
-   yolları (`/parts`, `/images`, `/atlas`, `/theatre`, `/academy`, `/voice`, `/pose`)
-   proje alt dizinine uyarlar, SPA için `404.html` ve `.nojekyll` üretir.
-4. `actions/upload-pages-artifact` + `actions/deploy-pages`
+```bash
+npm run build   # dist/ üretilir, ardından Arcada'da yayınla
+```
 
-Pages kaynağı **GitHub Actions** olarak ayarlanmalıdır:
-`Settings → Pages → Build and deployment → Source: GitHub Actions`.
+### Vercel
 
-### Vercel / Arcada
+Depo kökündeki `vercel.json` (`npm install --ignore-scripts`) Vercel dağıtımını da destekler;
+`api/` altındaki sunucusuz fonksiyonlar orada çalışır. Ortam değişkenleri (Supabase anahtarları)
+Vercel panosundan tanımlanmalıdır.
 
-Depo kökünde `vercel.json` bulunur (`npm install --ignore-scripts`). Ana canlı site
-Arcada üzerinde yayınlanmaktadır: <https://anatomi-ar-ruwp.arcada.app>
+### GitHub Pages (kullanılmıyor)
+
+GitHub Pages yalnızca statik dosya sunabildiği için `/api/atlas`, `/api/theatre`,
+`/api/section-tissues` gibi uç noktalar orada çalışmaz ve arayüz "Atlas yüklenemedi"
+durumunda kalır. Bu nedenle depoda Pages dağıtım iş akışı bulunmaz.
 
 ## Notlar
 
