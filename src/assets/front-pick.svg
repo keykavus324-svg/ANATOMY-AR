@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 683 1024">
+  <!-- The order is the anterior cutaway's surface order. Symmetric paths use
+       anatomical right (the viewer's left). Stroke widths follow vessel calibres. -->
+  <path data-part="brain" d="M281 91 Q255 19 341 10 Q424 14 401 91 Q382 77 341 94 Q305 77 281 91Z"/>
+  <path data-part="incisors" data-pair="" d="M322 184H342V207H322Z"/>
+  <path data-part="canines" data-pair="" d="M315 183H322V206H315Z"/>
+  <path data-part="premolars" data-pair="" d="M306 180L315 183V204L306 200Z"/>
+  <path data-part="mandible" d="M283 147L297 159L306 199Q341 215 377 199L386 159L400 147L388 206Q342 275 295 206Z"/>
+  <path data-part="nasal_bone" d="M333 109H350L353 132H329Z"/>
+  <path data-part="vomer" d="M339 130H344V165H339Z"/>
+  <path data-part="nasal_concha" data-pair="" d="M323 133H335V167H322Z"/>
+  <path data-part="frontal" d="M280 85Q345 101 404 85L400 116Q378 94 345 117L331 117Q309 96 282 116Z"/>
+  <path data-part="lacrimal" data-pair="" d="M324 111L333 113L328 133L322 132Z"/>
+  <path data-part="zygomatic" data-pair="" d="M273 122L292 139L310 145L301 162L277 160Z"/>
+  <path data-part="maxilla" d="M302 139H380L377 187H306Z"/>
+  <path data-part="auricle" data-pair="" d="M244 115Q251 102 265 125L273 170Q254 188 244 115Z"/>
+  <path data-part="parietal" data-pair="" d="M256 81Q258 10 324 1L280 86Z"/>
+  <path data-part="temporal" data-pair="" d="M260 91L283 73L293 153L275 187Z"/>
+  <path data-part="masseter" data-pair="" d="M270 156L290 159L301 218L275 206Z"/>
+  <path data-part="skull" d="M257 84Q252 1 342 0Q431 1 426 83L410 177L398 205Q341 274 284 205L270 170Z"/>
+  <path data-part="jugular" data-pair="" stroke-width="10" d="M300 220L303 317"/>
+  <path data-part="carotid" data-pair="" stroke-width="10" d="M307 221L315 307L323 336"/>
+  <path data-part="trachea" d="M314 229H369L355 355H328Z"/>
+  <path data-part="clavicle" data-pair="" d="M162 316Q197 308 255 321L298 324Q316 325 305 345L222 331Q187 323 168 329Z"/>
+  <path data-part="brachiocephalic_v" data-pair="" stroke-width="16" d="M305 323L329 353L342 358"/>
+  <path data-part="subclavian_v" data-pair="" stroke-width="10" d="M196 355Q267 299 306 321"/>
+  <path data-part="subclavian_a" data-pair="" stroke-width="8" d="M194 350Q240 309 308 309"/>
+  <path data-part="cervical_a" data-pair="" stroke-width="4" d="M291 218Q305 273 267 313"/>
+  <path data-part="sternocleidomastoid" data-pair="" d="M274 188L300 219L317 324L267 312Z"/>
+  <path data-part="trapezius" data-pair="" d="M146 318L280 244L275 292L231 328Z"/>
+  <path data-part="humerus" data-pair="" d="M111 360Q130 330 158 351Q177 365 145 406L122 599L135 642Q124 671 70 651L77 635L93 606L117 416Z"/>
+  <path data-part="axillary_v" data-pair="" stroke-width="6" d="M207 342L166 362Q118 323 107 365"/>
+  <path data-part="axillary_a" data-pair="" stroke-width="10" d="M207 353L155 401"/>
+  <path data-part="scapula" data-pair="" d="M111 343L149 314L225 326L176 416L141 370Z"/>
+  <path data-part="brachial_a" data-pair="" stroke-width="6" d="M152 405Q133 487 124 594L135 639"/>
+  <path data-part="brachial_v" data-pair="" stroke-width="7" d="M158 405Q137 535 129 595L141 643"/>
+  <path data-part="cephalic_v" data-pair="" stroke-width="6" d="M110 352L103 411L112 452L88 512L80 593L59 681L25 868"/>
+  <path data-part="deltoid" data-pair="" d="M72 401Q83 319 148 311L124 423L80 489Z"/>
+  <path data-part="brachialis" data-pair="" d="M63 492L108 458L108 591L71 657H52Z"/>
+  <path data-part="biceps" data-pair="" d="M77 402L173 372L176 496L160 574L137 647H58Z"/>
+  <path data-part="radius" data-pair="" d="M65 662Q76 645 90 661L53 833L57 873H30L68 678Z"/>
+  <path data-part="ulna" data-pair="" d="M90 658L118 655L91 719L68 861L51 877L67 761Z"/>
+  <path data-part="radial_a" data-pair="" stroke-width="5" d="M126 655L92 707L65 816L53 877M66 670L47 719L30 845"/>
+  <path data-part="ulnar_a" data-pair="" stroke-width="6" d="M121 649Q122 708 69 873"/>
+  <path data-part="brachioradialis" data-pair="" d="M69 598L104 666L43 879H19Q31 648 69 598Z"/>
+  <path data-part="flexor_carpi" data-pair="" d="M90 648L145 618L142 741L77 884H29Z"/>
+  <path data-part="scaphoid" data-pair="" d="M47 873H61V892H45Z"/>
+  <path data-part="lunate" data-pair="" d="M37 873H47V890H37Z"/>
+  <path data-part="triquetrum" data-pair="" d="M28 872H38V889H28Z"/>
+  <path data-part="trapezium" data-pair="" d="M55 884H71V901H55Z"/>
+  <path data-part="trapezoid" data-pair="" d="M49 887H55V903H49Z"/>
+  <path data-part="capitate" data-pair="" d="M40 886H50V904H40Z"/>
+  <path data-part="hamate" data-pair="" d="M28 886H41V903H28Z"/>
+  <path data-part="mc1" data-pair="" stroke-width="15" d="M67 902L81 940"/>
+  <path data-part="mc2" data-pair="" stroke-width="15" d="M48 907L46 964"/>
+  <path data-part="mc3" data-pair="" stroke-width="11" d="M34 908L30 965"/>
+  <path data-part="mc4" data-pair="" stroke-width="10" d="M28 907L20 963"/>
+  <path data-part="mc5" data-pair="" stroke-width="9" d="M21 904L14 960"/>
+  <path data-part="hp1" data-pair="" stroke-width="15" d="M84 950L89 975"/>
+  <path data-part="hd1" data-pair="" stroke-width="17" d="M91 983L95 1001"/>
+  <path data-part="hp2" data-pair="" stroke-width="16" d="M48 974L55 1016"/>
+  <path data-part="hp3" data-pair="" stroke-width="14" d="M31 971L45 1024"/>
+  <path data-part="hp4" data-pair="" stroke-width="11" d="M19 969L33 1024"/>
+  <path data-part="hp5" data-pair="" stroke-width="11" d="M12 964L30 1015"/>
+  <path data-part="hand_a" data-pair="" stroke-width="4" d="M50 897L74 941L87 994M39 891L38 969"/>
+  <path data-part="hand_v" data-pair="" d="M22 858H79L93 929L105 1008L86 1014L66 966L83 1024H24L11 970Z"/>
+  <path data-part="pulmonary_a" d="M354 428L365 393L399 387L401 402L380 407L374 436Z"/>
+  <path data-part="pulmonary_v" stroke-width="9" d="M398 414L437 434"/>
+  <path data-part="aorta" d="M331 418Q328 354 369 368L375 336L385 335L376 374L385 392L363 392L348 426Z"/>
+  <path data-part="brachiocephalic_a" stroke-width="6" d="M342 349L355 372"/>
+  <path data-part="coronary" stroke-width="5" d="M355 429L329 460L319 480M381 438Q391 459 379 486L397 513"/>
+  <path data-part="heart" d="M310 422Q334 400 382 427L395 405Q447 452 415 528L361 519L306 482Z"/>
+  <path data-part="vena" d="M313 346H343V428H313ZM310 464H334V537H310Z"/>
+  <path data-part="rib1" data-pair="" stroke-width="10" d="M275 333L245 337"/>
+  <path data-part="rib2" data-pair="" stroke-width="10" d="M244 335Q218 348 218 375"/>
+  <path data-part="rib3" data-pair="" stroke-width="11" d="M215 371Q191 401 211 423"/>
+  <path data-part="rib4" data-pair="" stroke-width="10" d="M198 408Q177 438 199 466"/>
+  <path data-part="rib5" data-pair="" stroke-width="10" d="M188 451Q171 485 195 507"/>
+  <path data-part="rib6" data-pair="" stroke-width="10" d="M184 487Q173 525 195 546"/>
+  <path data-part="rib7" data-pair="" stroke-width="9" d="M184 526Q180 560 196 579"/>
+  <path data-part="rib8" data-pair="" stroke-width="8" d="M187 562Q188 591 201 609"/>
+  <path data-part="rib9" data-pair="" stroke-width="7" d="M192 594Q196 627 205 633"/>
+  <path data-part="rib10" data-pair="" stroke-width="6" d="M200 621L208 645"/>
+  <path data-part="diaphragm" stroke-width="9" d="M199 590Q234 518 322 530Q451 542 483 590"/>
+  <path data-part="lungs" data-pair="" d="M191 464Q241 300 307 346L331 416L310 529Q222 544 198 599Z"/>
+  <path data-part="intercostal_ext" data-pair="" d="M228 341L267 334L192 462L211 651L182 621L168 425Z"/>
+  <path data-part="serratus_anterior" data-pair="" d="M153 391L226 336L184 505L193 582L178 574Z"/>
+  <path data-part="ribs" data-pair="" d="M198 353L255 333L200 440L221 647L184 626L169 425Z"/>
+  <path data-part="spine" d="M306 233H376L362 536H316Z"/>
+  <path data-part="gallbladder" d="M252 641L288 622L302 624L274 655L252 650Z"/>
+  <path data-part="stomach" d="M306 625L365 615L385 549Q461 526 461 601Q437 685 343 654Z"/>
+  <path data-part="liver" d="M201 580Q241 512 379 541L369 601L298 629L220 675L203 630Z"/>
+  <path data-part="duodenum" stroke-width="15" d="M325 624Q298 626 315 657L350 660"/>
+  <path data-part="pancreas" d="M294 608L417 574L463 650L293 671Z"/>
+  <path data-part="appendix" stroke-width="6" d="M261 817L274 830L280 862"/>
+  <path data-part="colon" d="M208 827L216 683Q258 641 318 665Q419 684 454 626L475 675L461 827Q458 893 354 880L390 842L427 814L428 687Q363 745 257 695L268 829Z"/>
+  <path data-part="smallbowel" d="M234 686L435 671L452 830L376 877L269 831Z"/>
+  <path data-part="iliac_v" data-pair="" stroke-width="13" d="M295 837L270 904"/>
+  <path data-part="iliac_a" data-pair="" stroke-width="11" d="M310 845L277 911"/>
+  <path data-part="femoral_a" data-pair="" stroke-width="10" d="M260 928L245 972L250 1024"/>
+  <path data-part="femoral_v" data-pair="" stroke-width="11" d="M251 928Q227 966 236 1024"/>
+  <path data-part="femur" data-pair="" d="M151 954L166 901Q192 891 203 924L224 903L240 924L207 974L217 1024H148Z"/>
+  <path data-part="sacrum" d="M288 838H394L353 944H329Z"/>
+  <path data-part="pelvis" data-pair="" d="M170 793L217 758L335 858L342 964L286 1007L220 973L184 913Z"/>
+  <path data-part="external_oblique" data-pair="" d="M160 538L193 534L230 786H174L182 659Z"/>
+  <path data-part="gluteus_medius" data-pair="" d="M147 937L167 783L189 770L206 928Z"/>
+  <path data-part="adductor_longus" data-pair="" d="M230 937L338 952L334 1024H234Z"/>
+  <path data-part="quadriceps" data-pair="" d="M150 927L287 939L335 1024H141Z"/>
+</svg>
