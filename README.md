@@ -124,6 +124,9 @@ Arcada üzerinde yayınlanmaktadır: <https://anatomi-ar-ruwp.arcada.app>
 
 - `public/parts`, `public/academy`, `public/theatre` gibi klasörler yüzlerce WebP görsel içerir;
   ilk yüklemede atlas görselinin ön yüklenmesi (`index.html` içindeki `preload`) sayfa açılışını hızlandırır.
+- `public/atlas/body.bin` (3D atlas mesh dosyası, `src/lib/renderer.ts` içinde `/atlas/body.bin?parts=2`
+  olarak istenir) kaynak Drive klasöründe bulunmuyordu; 3D atlas görünümü bu dosya eklenene kadar
+  yüklenemez. `public/atlas/section-detail.bin` mevcuttur.
 - `public/voice/` altındaki `espeak-ng` dosyaları kendi lisanslarına tabidir;
   ayrıntılar için `public/voice/NOTICE.txt` ve `public/voice/COPYING.txt` dosyalarına bakın.
 
