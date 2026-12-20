@@ -1,0 +1,61 @@
+button.voice-trigger {
+  display:inline-flex; flex:none; align-items:center; justify-content:center; height:30px; padding:0 9px; gap:5px;
+  border-radius:9px; color:#00786f; background:#f0f9f8; font:620 12px/1 var(--font-sans); white-space:nowrap;
+}
+button.voice-trigger:hover, button.voice-trigger[aria-expanded=true] { background:#d5f4ef; color:#00655c; }
+button.voice-trigger svg.lucide { width:16px; height:16px; }
+.card-top .voice-trigger, .cl-step .voice-trigger, .cb-category .voice-trigger { margin-left:auto; }
+.inspector .card-top { gap:6px; }
+.inspector .card-top .icon-btn { margin-right:0; }
+.inspector .name-line .voice-trigger, .camera-on .voice-trigger { display:none; }
+.ac-term-card button.voice-trigger { background:white; margin-right:4px; }
+.cl-step { gap:8px; }
+.cb-category button.voice-trigger { color:#d7fff9; background:#ffffff12; border:1px solid #ffffff3d; }
+.cb-category button.voice-trigger:hover, .cb-category button.voice-trigger[aria-expanded=true] { background:#ffffff22; }
+.cb-category .voice-trigger ~ span { margin-left:4px; }
+.voice-panel {
+  position:fixed; inset:auto; margin:0; z-index:120; box-sizing:border-box; width:min(342px,calc(100vw - 20px)); max-height:calc(100dvh - 20px); overflow:auto;
+  background:#fff; border:1px solid #d7e5e8; border-radius:19px; padding:12px 15px 14px; color:#193749;
+  box-shadow:0 14px 48px #1338492b,0 3px 9px #1e374b0f; font:500 14px/1.45 var(--font-sans); text-align:left;
+}
+.voice-header, .voice-controls, .voice-panel button { display:flex; gap:8px; align-items:center; }
+.voice-panel button { justify-content:center; height:34px; width:34px; border-radius:50%; color:#476077; }
+.voice-panel button:enabled:hover { background:#ebf6f5; color:#00746c; }
+.voice-panel button svg.lucide { width:18px; height:18px; }
+.voice-header > svg.lucide { width:20px; color:#008578; }
+.voice-header > b { color:#173343; font:780 15px var(--font-display); }
+.voice-header > small { margin-left:auto; font-size:12px; font-weight:620; color:#597186; font-variant-numeric:tabular-nums; }
+.voice-header button { margin-right:-6px; }
+.voice-text { margin:8px 0 12px; padding:12px 14px; border-radius:12px; background:#f0f8f8; color:#25445a; font:510 16px/1.56 var(--font-sans); overflow-wrap:anywhere; }
+.voice-text mark { background:#00786f; color:white; border-radius:4px; box-shadow:0 0 0 2px #00786f; }
+.voice-failure { color:#984029; margin:0 0 9px; font-size:13px; }
+.voice-controls .voice-play { background:#008b7d; color:white; height:40px; width:40px; }
+.voice-controls .voice-play:enabled:hover { color:white; background:#006c64; }
+.voice-controls :is(.lucide-pause,.lucide-play) { fill:currentColor; }
+.voice-controls label { margin-left:auto; position:relative; height:33px; }
+.voice-panel .voice-controls select { position:static; width:85px; height:33px; padding:0 26px 0 12px; border:1px solid #dae6eb; border-radius:9px; appearance:none; opacity:1; cursor:pointer; color:#284458; background:#f8fafb; font:620 13px var(--font-sans); }
+.voice-controls label > svg { position:absolute; top:9px; right:8px; width:15px; height:15px; color:#586f7e; pointer-events:none; }
+.voice-panel.voice-mini { display:flex; flex-direction:row-reverse; align-items:center; gap:6px; padding:8px; border-radius:16px; }
+.voice-mini .voice-controls { flex:1; gap:3px; }
+.voice-mini .voice-header { gap:1px; }
+.voice-mini .voice-header button { margin:0; }
+.voice-mini .voice-text, .voice-mini .voice-header > :not(button) { display:none; }
+@media (min-width:791px) and (max-width:1190px) {
+  .card-top .voice-trigger { padding:0 6px; }
+}
+@media(max-width:790px) {
+  .application:not(.camera-on) .inspector .name-line .voice-trigger { display:inline-flex; padding:0; width:35px; height:35px; border:1px solid #c8e9e6; border-radius:11px; }
+  .inspector .name-line .voice-trigger span { display:none; }
+  .inspector .name-line .voice-trigger svg { width:18px; height:18px; }
+}
+@media(max-width:409px) {
+  .inspector .name-line .pulse-launch { width:35px; padding:0; }
+  .inspector .name-line .pulse-launch span { display:none; }
+}
+@media (max-width:365px), (min-width:550px) and (max-width:790px) and (max-height:520px) {
+  :is(.cl-step,.cb-category,.ac-term-card) button.voice-trigger span { display:none; }
+}
+@media (min-width:550px) and (max-width:790px) and (max-height:520px) {
+  .application:not(.camera-on) .inspector .name-line .voice-trigger { display:none; }
+}
+@media print { .voice-panel,button.voice-trigger { display:none !important; } }

@@ -1,0 +1,40 @@
+Türkçe seslendirme · Turkish speech worker
+
+The independent worker in this directory uses eSpeak NG by the eSpeak NG
+contributors, based on eSpeak by Jonathan Duddington, and Echogarden's
+Emscripten distribution. Licensed under GNU GPL v3, without warranty.
+License: COPYING.txt. Worker source: reader.js.
+
+Upstream source and build instructions:
+https://github.com/echogarden/espeak-ng/tree/fork
+https://github.com/echogarden/espeak-ng-emscripten
+https://github.com/espeak-ng/espeak-ng
+
+The engine is from @echogarden/espeak-ng-emscripten 0.3.5.
+Modification for AnatomiAR (2026): the packaged data and the corresponding
+file index in espeak-ng.js are reduced to Turkish and the engine's base
+English dictionary. The synthesis code is unchanged.
+
+To reproduce the files, install @echogarden/espeak-ng-emscripten@0.3.5 in
+an empty folder and run the following as a Node .mjs script in that folder:
+
+import { readFileSync, writeFileSync, copyFileSync } from 'node:fs'
+const base = 'node_modules/@echogarden/espeak-ng-emscripten/'
+const bytes = readFileSync(base + 'espeak-ng.data')
+const chunks = []
+const js = readFileSync(base + 'espeak-ng.js', 'utf8').replace(
+  /loadPackage\(\{files:\[(.*?)\],remote_package_size:\d+\}\)/s, (_, list) => {
+    const files = []
+    let pos = 0
+    for (const [, filename, start, end] of list.matchAll(/filename:"([^"]+)",start:(\d+),end:(\d+)/g)) {
+      if (!/\/(tr_dict|en_dict|intonations|phontab|phonindex|phondata|lang\/trk\/tr|lang\/gmw\/en(?:-US)?)$/.test(filename)) continue
+      const chunk = bytes.subarray(+start, +end)
+      files.push({ filename, start: pos, end: pos + chunk.length })
+      chunks.push(chunk)
+      pos += chunk.length
+    }
+    return `loadPackage(${JSON.stringify({files,remote_package_size:pos})})`
+  })
+writeFileSync('espeak-ng.js', '// Turkish data subset, 2026. See NOTICE.txt. GPL-3.0.\n' + js)
+writeFileSync('espeak-ng.data', Buffer.concat(chunks))
+copyFileSync(base + 'COPYING', 'COPYING.txt')

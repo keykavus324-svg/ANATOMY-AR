@@ -1,0 +1,45 @@
+.classroom .fp-open { border-radius:12px; border:1px solid #d8e4ed; background:linear-gradient(105deg,#e5f7f4,#f1efff); min-height:44px; padding:8px 13px; color:#135952; font-size:14px; gap:9px; }
+.classroom .fp-open:hover { border-color:#83c7bd; }
+.fp-open small { margin-left:auto; color:#554a89; font-size:12px; font-weight:570; }
+.fp-open svg:last-child { color:#6350aa; }
+.fp-game .cl-step b { color:var(--cl-muted); font-size:13px; font-weight:600; }
+.fp-game h3 { outline:0; }
+.fp-game h3 + p { margin-top:-7px; }
+.fp-game .cc-card { padding:15px 17px; }
+.fp-game .ac-pointer:disabled { opacity:1; cursor:default; }
+.fp-game .ac-pointer span { display:block; }
+.fp-game .ac-dot:not(.target-dot) { width:11px; height:11px; }
+.fp-game .ac-dot::after { inset:calc(50% - var(--reach)); border-radius:50%; }
+.fp-game .ac-pointer.short { font-size:16px; font-weight:700; }
+.fp-game .ac-pointer.short:enabled { min-height:36px; border-radius:12px; background:#e5f8f5; color:#00675e; border-color:#6fc8bc; }
+.fp-game .ac-pointer.short:enabled:hover { background:var(--cl-dark); color:white; }
+.fp-cards { display:grid; grid-template-columns:1fr 1fr; gap:16px; max-width:315px; width:90%; margin:7px auto; }
+.fp-cards button { position:relative; min-height:clamp(124px,20dvh,176px); border-radius:16px; color:white; background:repeating-radial-gradient(ellipse at 110% 128%,transparent 0 9px,#fff1 10px 11px),linear-gradient(140deg,#10a79a,#005a58); box-shadow:0 5px 0 #004f4d,0 12px 20px #1634481a; }
+.fp-cards button + button { background:repeating-radial-gradient(ellipse at -10% 128%,transparent 0 9px,#fff1 10px 11px),linear-gradient(140deg,#9980de,#4f409b); box-shadow:0 5px 0 #3b2f79,0 12px 20px #1634481a; }
+.fp-cards button::before { content:''; position:absolute; inset:7px; border-radius:11px; border:1px solid #ffffff78; }
+.fp-cards button span { width:56px; height:56px; font:800 37px/54px var(--font-display); border:1px solid #fff9; background:#ffffff1f; border-radius:50%; }
+@media (hover:hover) and (prefers-reduced-motion:no-preference) { .fp-cards button:hover { transform:translateY(-4px); } }
+.fp-audio,.fp-audio small { display:flex; align-items:center; gap:8px; justify-content:center; }
+.fp-audio small { color:var(--cl-muted); font-size:12px; }
+.fp-audio small svg { width:15px; height:15px; }
+.fp-game .voice-trigger { background:white; border:1px solid var(--cl-line); min-height:35px; }
+@media(max-width:520px) {
+  .classroom .fp-open { font-size:13px; padding:7px 10px; gap:6px; }
+  .fp-open small { font-size:11px; }
+  .fp-cards { max-width:263px; margin-block:3px 7px; }
+  .fp-game .cl-step .voice-trigger { width:35px; }
+  .fp-game .cl-step .voice-trigger span { display:none; }
+  .fp-game .cc-card { padding:10px 12px; }
+  .fp-game .cc-card p { margin-top:5px; }
+  .fp-game .cc-study { gap:10px; }
+  .fp-game .cc-study .cl-choices { gap:6px; }
+  .fp-game .cc-study .cl-choices button { padding-block:6px; }
+  .fp-game .cc-study .cl-main { min-height:43px; }
+  .fp-game .cc-study > p { font-size:13px; }
+}
+@media(max-width:520px) and (max-height:700px) {
+  .fp-game .cc-view .academy-plate:not(.ac-expanded) { height:clamp(151px,24dvh,193px); }
+  .fp-game .cc-view { padding-block:8px; }
+  .fp-game .cc-view .ac-plate-actions { margin-top:5px; }
+  .fp-cards button { min-height:104px; }
+}
