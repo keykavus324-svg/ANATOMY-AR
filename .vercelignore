@@ -1,0 +1,9 @@
+dist
+dist/**
+node_modules
+node_modules/**
+.agon-env/**
+public/pose/wasm
+public/pose/wasm/**
+_preview
+_preview/**
